@@ -10,8 +10,8 @@
  Name, H pixels, Scanlines, Frame Rate, H position, H zoom, 
  V position, H Front Porch, H Sync, H Back Porch, V Sync, H Frequency.
 
-megadrive 1920 240 59.92 -9 3 5 48 192 240 5 15734
-megadrive50 1920 288 49.70 -9 3 5 48 192 240 5 15625
+     megadrive 1920 240 59.92 -9 3 5 48 192 240 5 15734
+     megadrive50 1920 288 49.70 -9 3 5 48 192 240 5 15625
 segacd 1920 240 59.92 -9 3 4 48 192 240 5 15734
 segacd50 1920 240 49.70 -9 3 5 48 192 240 5 15625
 sega32x 1920 240 59.92 -9 3 4 48 192 240 5 15734

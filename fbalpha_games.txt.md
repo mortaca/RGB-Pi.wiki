@@ -1,3 +1,4 @@
+`
 Name, H pixels, Scanlines, Frame Rate, H position, H zoom, V position, 
 H Front Porch, H Sync, H Back Porch, V Sync, H Frequency, Core, Orientation.
 
@@ -4954,3 +4955,4 @@ zunkyou 1920 224 60.000000 -8 -25 5 48 192 240 5 15734 fba_libretro_0.2.97.37.so
 zupapa 1920 224 59.185606 -8 -25 5 48 192 240 5 15734 fba_libretro_0.2.97.37.so H
 zzyzzyxx 1920 224 60.000000 -8 -25 5 48 192 240 5 15734 fba_libretro_0.2.97.37.so V
 zzyzzyxx2 1920 224 60.000000 -8 -25 5 48 192 240 5 15734 fba_libretro_0.2.97.37.so V
+`

@@ -1,3 +1,5 @@
+20.04.2018 Update to FBA 0.2.97.42 core by @Fran_Tron & @theretroist
+
 Name, H pixels, Scanlines, Frame Rate, H position, H zoom, V position, 
 H Front Porch, H Sync, H Back Porch, V Sync, H Frequency, Core, Orientation.
 
@@ -19,7 +21,7 @@ H Frequency   :  Horizontal Frequency, can be tweaked to force 625 lines mode (e
 Core          :  Libretro core to use.
 Orientation   :  Game Orientation, can be HORIZONTAL(H) or VERTICAL(V).
 
-default 1920 224 60.000000 -5 -27 4 48 50 240 5 15734 fba_libretro.so H
+default 1920 224 60.000000 -5 -27 4 48 100 240 5 15734 fba_libretro.so H
 
 1941 1920 224 59.637405 -5 -27 4 48 50 240 5 15734 fba_libretro.so V
 1941j 1920 224 59.637405 -5 -27 4 48 50 240 5 15734 fba_libretro.so V
